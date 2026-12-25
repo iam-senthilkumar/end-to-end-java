@@ -73,6 +73,7 @@
         </configuration>
       </plugin>
     </plugins>
+</build>
 	<distributionManagement>
     <repository>
         <id>maven-releases</id>
@@ -84,5 +85,5 @@
         <url>http://3.110.56.250:8081/repository/maven-snapshots/</url>
     </snapshotRepository>
 </distributionManagement>
-  </build>
+
 </project>
